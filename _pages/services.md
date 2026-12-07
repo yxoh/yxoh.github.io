@@ -20,19 +20,11 @@ permalink: /services/
 <ul>
   <li>Conference PC/Reviewer: 
    <ul>
-    <li>2026: ICLR, ARR, AsiaCCS, AISEC</li>
+    <li>2027: Usenix Security, SAIS</li>
+    <li>2026: ICLR, ARR (Area Chair), AsiaCCS, SaTML,  AISEC</li>
     <li>2025: ACM CCS, ARR, CVPR, KDD, AISEC (top reviewer)</li>
    </ul>
   </li>
   <li>Journal Reviewer: TIFS, TDSC, TOPS, TKDE
-  </li>
-  <li>External Reviewer: 
-    <ul>
-      <li>2025: Usenix Security, NDSS</li>
-      <li>2024: S&P, ACM CCS, ICLR, NeurIPS, ECCV, CVPR, KDD, WWW</li>
-      <li>2023: ACM CCS, NeurIPS, ICLR, ICML, KDD, WWW</li>
-      <li>2022: ACM CCS, USENIX Security, NeurIPS, ICLR</li>
-      <li>2021: ACM CCS, ICLR</li>
-    </ul>
   </li>
 </ul>
